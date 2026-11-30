@@ -1,0 +1,10 @@
+# Automatically generated bibliography
+_data/references.json
+
+# Jekyll generated files
+_site/
+.jekyll-cache/
+.jekyll-metadata
+
+# Python cache
+__pycache__/
