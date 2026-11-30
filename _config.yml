@@ -1,25 +1,17 @@
-
 title: Literature Review
 description: Research notes on river engineering and ecology
 
-remote_theme: just-the-docs/just-the-docs
+remote_theme: just-the-docs/just-the-docs@v0.9.0
 
 plugins:
   - jekyll-remote-theme
 
-# Language
 lang: ja
 
-# Search
 search_enabled: true
-
-# Appearance
 color_scheme: light
+nav_enabled: true
 
-# Navigation
 heading_anchors: true
 back_to_top: true
 back_to_top_text: "Back to top"
-
-# Footer
-footer_content: "Literature Review and Research Notes"
