@@ -23,7 +23,7 @@ keywords:
 - [Eawag, Flood protection for aquatic organisms: Bedload plays an important role](https://www.eawag.ch/en/info/portal/news/news-detail/flood-protection-for-aquatic-organisms-bedload-plays-an-important-role/)
 
 - 現地調査の困難さから，洪水時におけるrefugiaの利用可能性に関する知見は限られている。
-- 水理模型実験と数値シミュレーションを組み合わせた方法によって，dynamic river wideningがrefugia availlabilityに与える効果について，特に上流からの土砂供給に基づいて研究した。 
+- 水理模型実験と数値シミュレーションを組み合わせた方法によって，dynamic river wideningがrefugia availlabilityに与える効果について，特に上流からの土砂供給条件の違いに注目して研究した。 
 
 
 ## Methods
