@@ -4,23 +4,65 @@ from pathlib import Path
 
 import bibtexparser
 from bibtexparser.bparser import BibTexParser
-from bibtexparser.customization import convert_to_unicode
+from bibtexparser.customization import convert_to_unicode, splitname
 
 ROOT = Path(__file__).resolve().parents[1]
 
 BIB_PATH = ROOT / "_data" / "references.bib"
 JSON_PATH = ROOT / "_data" / "references.json"
 
-# BibTeXの読み込み
+
+# ========================================
+# Generate short citation
+# ========================================
+
+def make_citation(author, year):
+
+    authors = author.split(" and ") if author else []
+
+    surnames = []
+
+    for name in authors:
+        parts = splitname(name.strip())
+
+        surname = " ".join(
+            parts["von"] + parts["last"]
+        )
+
+        surnames.append(surname)
+
+    if len(surnames) == 0:
+        citation = "Unknown"
+
+    elif len(surnames) == 1:
+        citation = surnames[0]
+
+    elif len(surnames) == 2:
+        citation = f"{surnames[0]} & {surnames[1]}"
+
+    else:
+        citation = f"{surnames[0]} et al."
+
+    return f"{citation} ({year})"
+
+
+# ========================================
+# Read BibTeX
+# ========================================
+
 parser = BibTexParser(common_strings=True)
 parser.customization = convert_to_unicode
 
 with BIB_PATH.open("r", encoding="utf-8") as f:
     database = bibtexparser.load(f, parser=parser)
 
+
+# ========================================
+# Convert to JSON
+# ========================================
+
 references = {}
 
-# 公開してよい書誌情報のみ抽出
 fields = [
     "author",
     "title",
@@ -42,7 +84,16 @@ for entry in database.entries:
         for field in fields
     }
 
-# JSONファイルの保存
+    references[key]["citation"] = make_citation(
+        entry.get("author", ""),
+        entry.get("year", "")
+    )
+
+
+# ========================================
+# Save JSON
+# ========================================
+
 with JSON_PATH.open("w", encoding="utf-8") as f:
     json.dump(
         references,

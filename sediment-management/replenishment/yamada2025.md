@@ -14,8 +14,6 @@ pdf: "https://drive.google.com/file/d/FILE_ID/view"
 
 {% include bibliography.html %}
 
-# Yamada et al. (2025)
-
 ## Bibliographic information
 
 - Authors:

@@ -14,19 +14,17 @@ Research notes on river engineering and ecology
 
 {% assign reviews = site.pages | where: "review", true | sort: "review_date" | reverse %}
 
-<div class="review-history">
+<div class="review-history" markdown="0">
 {% for paper in reviews %}
-  <div class="review-row">
-    <span class="review-date">
-      {{ paper.review_date | date: "%Y.%m.%d" }}
-    </span>
-    <span class="review-topic" data-topic="{{ paper.topic }}">
-      {{ paper.topic }}
-    </span>
-    <a href="{{ paper.url | relative_url }}">
-      {{ paper.title }}
-    </a>
-  </div>
+{% assign ref = site.data.references[paper.bibkey] %}
+<div class="review-row">
+  <span class="review-date">{{ paper.review_date | date: "%Y.%m.%d" }}</span>
+  <span class="review-topic" data-topic="{{ paper.topic | escape }}">{{ paper.topic | escape }}</span>
+  <a href="{{ paper.url | relative_url }}">{{ ref.citation | default: paper.title | escape }}</a>
+  {% if paper.pdf %}
+  <a class="pdf-link" href="{{ paper.pdf | escape }}" target="_blank" rel="noopener noreferrer">PDF 🔒</a>
+  {% endif %}
+</div>
 {% endfor %}
 </div>
 

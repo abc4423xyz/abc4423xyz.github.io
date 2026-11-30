@@ -8,7 +8,8 @@
     "number": "3",
     "pages": "120--135",
     "doi": "10.xxxx/xxxxx",
-    "publisher": ""
+    "publisher": "",
+    "citation": "Smith & Brown (2026)"
   },
   "Yamada2025": {
     "author": "Yamada, Taihei and Makino, Hitomi and Asahida, Takashi",
@@ -19,6 +20,7 @@
     "number": "7",
     "pages": "",
     "doi": "10.1111/rec.70111",
-    "publisher": ""
+    "publisher": "",
+    "citation": "Yamada et al. (2025)"
   }
 }
