@@ -5,26 +5,23 @@
 
 <div class="bibliographic-info">
 
-  <h2>{{ ref.title | escape }}</h2>
+  <h1>{{ ref.title | escape }}</h1>
 
   <p class="bib-authors">
     {{ ref.author | replace: " and ", "; " | escape }}
   </p>
 
-  <p>
+  <p class="bib-journal">
     <em>{{ ref.journal | escape }}</em>
     ({{ ref.year | escape }})
-
-    {% if ref.volume != "" %}
-      , {{ ref.volume | escape }}
+    {% if ref.volume != "" %},
+      {{ ref.volume | escape }}
     {% endif %}
-
     {% if ref.number != "" %}
       ({{ ref.number | escape }})
     {% endif %}
-
-    {% if ref.pages != "" %}
-      , {{ ref.pages | replace: "--", "–" | escape }}
+    {% if ref.pages != "" %},
+      {{ ref.pages | replace: "--", "–" | escape }}
     {% endif %}
   </p>
 
@@ -44,7 +41,7 @@
          class="btn btn-outline"
          target="_blank"
          rel="noopener noreferrer">
-        Open PDF 🔒
+        PDF 🔒
       </a>
     {% endif %}
 
@@ -54,7 +51,7 @@
 
 {% else %}
 
-<p>Bibliographic information not found: {{ page.bibkey | escape }}</p>
+<p>Bibliographic information not found:
+{{ page.bibkey | escape }}</p>
 
 {% endif %}
-
