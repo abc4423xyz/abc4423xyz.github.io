@@ -1,13 +1,9 @@
-
 ---
-title: Sediment replenishment
+title: Home
 layout: default
-parent: Sediment management
-has_children: true
 nav_order: 1
 ---
 
-# Sediment replenishment
+# Literature Review
 
-置き土による河床地形、河床材料および
-河川生態系への影響に関する既往研究を整理する。
+河川工学・河川生態学に関する論文レビューと研究ノート
