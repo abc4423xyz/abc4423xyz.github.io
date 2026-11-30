@@ -1,1 +1,60 @@
 
+{% assign ref = site.data.references[page.bibkey] %}
+
+{% if ref %}
+
+<div class="bibliographic-info">
+
+  <h2>{{ ref.title | escape }}</h2>
+
+  <p class="bib-authors">
+    {{ ref.author | replace: " and ", "; " | escape }}
+  </p>
+
+  <p>
+    <em>{{ ref.journal | escape }}</em>
+    ({{ ref.year | escape }})
+
+    {% if ref.volume != "" %}
+      , {{ ref.volume | escape }}
+    {% endif %}
+
+    {% if ref.number != "" %}
+      ({{ ref.number | escape }})
+    {% endif %}
+
+    {% if ref.pages != "" %}
+      , {{ ref.pages | replace: "--", "–" | escape }}
+    {% endif %}
+  </p>
+
+  <div class="paper-links">
+
+    {% if ref.doi != "" %}
+      <a href="https://doi.org/{{ ref.doi | escape }}"
+         class="btn btn-outline"
+         target="_blank"
+         rel="noopener noreferrer">
+        DOI
+      </a>
+    {% endif %}
+
+    {% if page.pdf %}
+      <a href="{{ page.pdf | escape }}"
+         class="btn btn-outline"
+         target="_blank"
+         rel="noopener noreferrer">
+        Open PDF 🔒
+      </a>
+    {% endif %}
+
+  </div>
+
+</div>
+
+{% else %}
+
+<p>Bibliographic information not found: {{ page.bibkey | escape }}</p>
+
+{% endif %}
+
