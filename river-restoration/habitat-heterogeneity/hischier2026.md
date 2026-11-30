@@ -9,6 +9,7 @@ review_date: "2026-11-30"
 topic: Habitat heterogeneity and refugia
 
 bibkey: hischier2026
+pdf: "https://drive.google.com/file/d/1Nmjr-fOi-WKhI6ORTbm9rT-nWNzd_DUX/view?usp=sharing"
 
 keywords:
   - River restoration
