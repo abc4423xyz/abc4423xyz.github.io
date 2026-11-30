@@ -1,9 +1,11 @@
 ---
-title: Home
+title: Sediment replenishment
 layout: default
+parent: Sediment management
 nav_order: 1
+has_children: true
 ---
 
-# Literature Review
+# Sediment replenishment
 
-河川工学・河川生態学に関する論文レビューと研究ノート
+置き土に関する既往研究を整理する。
