@@ -1,3 +1,4 @@
+
 ---
 title: Home
 layout: default
@@ -6,18 +7,31 @@ nav_order: 1
 
 # Literature Review
 
-河川工学・河川生態学に関する論文レビューと研究ノート
+Research notes on river engineering and ecology
 
 ---
 
-## Research Topics
+## Recent Reviews
 
-- Sediment management
-- River morphology
-- River restoration
-- Aquatic ecology
-- Remote sensing and machine learning
-- Statistics and Bayesian modeling
+{% assign reviews = site.pages | where: "review", true | sort: "review_date" | reverse %}
+
+<div class="review-history">
+{% for paper in reviews %}
+  <div class="review-row">
+    <span class="review-date">
+      {{ paper.review_date | date: "%Y.%m.%d" }}
+    </span>
+    <span class="review-topic" data-topic="{{ paper.topic }}">
+      {{ paper.topic }}
+    </span>
+    <a href="{{ paper.url | relative_url }}">
+      {{ paper.title }}
+    </a>
+  </div>
+{% endfor %}
+</div>
+
+---
 
 ## About this site
 
