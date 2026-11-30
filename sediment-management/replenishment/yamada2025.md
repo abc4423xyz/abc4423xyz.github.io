@@ -7,8 +7,12 @@ grand_parent: Sediment management
 review: true
 review_date: "2026-11-30"
 topic: Sediment replenishment
-year: 2025
+
+bibkey: Yamada2025
+pdf: "https://drive.google.com/file/d/FILE_ID/view"
 ---
+
+{% include bibliography.html %}
 
 # Yamada et al. (2025)
 
