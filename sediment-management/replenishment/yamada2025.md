@@ -1,4 +1,3 @@
-
 ---
 title: Yamada et al. (2025)
 layout: default
