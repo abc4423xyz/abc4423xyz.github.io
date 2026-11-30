@@ -22,8 +22,9 @@ h1, h2, h3, h4, h5, h6 {
 // ========================================
 
 .main-content {
-  font-size: 18px;
-  line-height: 1.8;
+  font-size: 17px;
+  line-height: 1.9;
+  font-weight: 400;
 }
 
 .site-title {
@@ -36,6 +37,10 @@ h1, h2, h3, h4, h5, h6 {
 
 h1, h2, h3, h4 {
   font-weight: 700;
+}
+
+.main-content p {
+  margin-bottom: 1.2em;
 }
 
 // ========================================
