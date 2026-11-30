@@ -1,14 +1,77 @@
-body,
-.site-title,
-.nav-list-link,
-.main-content,
-.search-input,
-.search-result,
-h1, h2, h3, h4, h5, h6 {
-  font-family:
-    "Computer Modern Serif",
-    "Yu Gothic",
-    "Hiragino Kaku Gothic ProN",
-    "Meiryo",
-    serif;
+
+// ========================================
+// Review history
+// ========================================
+
+.review-history {
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.review-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.review-date {
+  font-size: 15px;
+  color: #777;
+  min-width: 95px;
+  font-variant-numeric: tabular-nums;
+}
+
+.review-topic {
+  font-size: 13px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background-color: #eeeeee;
+  color: #555555;
+}
+
+.review-row a {
+  font-size: 17px;
+  font-weight: 500;
+}
+
+// ========================================
+// Topic colors
+// ========================================
+
+.review-topic[data-topic="Sediment replenishment"] {
+  background-color: #e5f3ea;
+  color: #287d59;
+}
+
+.review-topic[data-topic="Sediment flushing"] {
+  background-color: #faf0df;
+  color: #a46a22;
+}
+
+.review-topic[data-topic="Sediment bypassing"] {
+  background-color: #e0f2f1;
+  color: #00796b;
+}
+
+.review-topic[data-topic="River morphology"] {
+  background-color: #e8effb;
+  color: #385f9e;
+}
+
+.review-topic[data-topic="Aquatic ecology"] {
+  background-color: #fce8ec;
+  color: #ad4562;
+}
+
+.review-topic[data-topic="Bayesian statistics"] {
+  background-color: #f1e8f7;
+  color: #8050a5;
+}
+
+.review-topic[data-topic="Machine learning"] {
+  background-color: #fff3e0;
+  color: #bf6500;
 }
